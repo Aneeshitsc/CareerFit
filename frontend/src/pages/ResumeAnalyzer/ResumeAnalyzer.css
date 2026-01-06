@@ -1,0 +1,59 @@
+.resume-analyzer {
+  max-width: 800px;
+  margin: 3rem auto;
+  background: #ffffffd9;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.resume-analyzer h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 0.5rem;
+}
+
+.resume-analyzer p {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.resume-input,
+.jobdesc-input {
+  width: 100%;
+  height: 180px;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  font-family: inherit;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.analyze-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.analyze-btn:hover {
+  background-color: #1e40af;
+}
+
+.analysis-result {
+  background: #f9f9ff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 2rem;
+  border-left: 4px solid #2563eb;
+  white-space: pre-wrap;
+}

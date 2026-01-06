@@ -1,0 +1,141 @@
+/* body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  color: #111111;
+  background-color: rgba(255, 255, 255, 0.95); /* fallback */
+ /* } */
+
+/* This lets your main content grow and push the footer down */
+/* main {
+  flex: 1;
+} */ */
+
+
+/* ===== Base Reset ===== */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #111;
+}
+
+/* ===== Main Wrapper (Applies background and layout) ===== */
+.main-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  color: #111;
+  background-color: rgba(255, 255, 255, 0.95); /* fallback for transparency */
+}
+
+/* ===== Page Structure ===== */
+main {
+  flex: 1;
+}
+
+/* ===== Footer Styling ===== */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Dashboard Page ===== */
+.dashboard-container {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.9);
+  min-height: 80vh;
+  backdrop-filter: blur(6px);
+}
+
+.dashboard-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #007bff;
+}
+
+.resume-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.resume-card {
+  background: white;
+  padding: 1.2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  line-height: 1.6;
+  position: relative;
+}
+
+.timestamp {
+  font-size: 0.8rem;
+  color: gray;
+  display: block;
+  margin-top: 0.8rem;
+  text-align: right;
+}
+
+/* ===== Hero Section ===== */
+.hero-section {
+  height: 45vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-overlay {
+  background-color: rgba(255, 255, 255, 0.88);
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 800px;
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 1.4rem;
+  }
+
+  .dashboard-container {
+    padding: 1rem;
+  }
+
+  .resume-card {
+    padding: 1rem;
+  }
+}

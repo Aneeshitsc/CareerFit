@@ -1,0 +1,98 @@
+.dashboard {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.dashboard h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #222;
+  font-size: 1.8rem;
+}
+
+.no-data {
+  text-align: center;
+  color: #777;
+}
+
+.resume-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.resume-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.resume-card:hover {
+  transform: translateY(-3px);
+}
+
+.resume-card h3 {
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+
+.resume-card section {
+  margin-bottom: 1.5rem;
+}
+
+.resume-card h4 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list li {
+  background: #e6f0ff;
+  color: #0056b3;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.project-item {
+  margin-bottom: 0.8rem;
+}
+
+.project-item strong {
+  color: #007bff;
+}
+
+.ats-score {
+  text-align: center;
+}
+
+.score-bar {
+  background: #eee;
+  border-radius: 8px;
+  height: 12px;
+  overflow: hidden;
+  margin: 0.5rem 0;
+}
+
+.score-fill {
+  background: linear-gradient(90deg, #00c853, #007bff);
+  height: 100%;
+  transition: width 0.5s ease;
+}
+
+.dashboard-loading {
+  text-align: center;
+  margin-top: 5rem;
+  font-size: 1.2rem;
+  color: #555;
+}
